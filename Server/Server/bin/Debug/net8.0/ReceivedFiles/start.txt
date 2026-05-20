@@ -1,0 +1,17 @@
+تثبيت docker
+-------------------------------------
+sudo apt install docker.io -y
+
+sudo systemctl start docker
+sudo systemctl enable docker
+
+sudo usermod -aG docker $USER
+
+تنزيل الموقع
+-------------------------------------------
+docker pull bkimminich/juice-shop
+docker run -d -p 3000:3000 bkimminich/juice-shop
+
+تشغيل الموقع من المتصفح
+------------------------------------------------------------------------
+http://localhost:3000
